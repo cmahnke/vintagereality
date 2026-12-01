@@ -142,7 +142,6 @@ enableRobotsTXT = true
 
 [security]
   [security.http]
-  [security.http]
     mediaTypes = [
       '^application/json$',
       '^application/json;\s?charset=[uU][tT][fF]-8$',
