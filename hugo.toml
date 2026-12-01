@@ -142,11 +142,15 @@ enableRobotsTXT = true
 
 [security]
   [security.http]
-  mediaTypes = ['^application/json$',
-                '^application/json;\s?charset=[uU][tT][fF]-8$',
-                '^application/ld\+json;charset=[uU][tT][fF]-8$',
-                '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$',
-                '^application/sparql-results\+json$']
+  [security.http]
+    mediaTypes = [
+      '^application/json$',
+      '^application/json;\s?charset=[uU][tT][fF]-8$',
+      '^application/ld\+json$',
+      '^application/ld\+json;\s?charset=[uU][tT][fF]-8$',
+      '^application/sparql-results\+json$',
+      '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$'
+    ]
     urls = ['^https://query.wikidata.org/.*', 'https://www.wikidata.org', '^https://(en|de)\.wikipedia\.org/.*', '^https://christianmahnke.de/*', '^https://static\.projektemacher\.org/.*']
 
 [caches]
